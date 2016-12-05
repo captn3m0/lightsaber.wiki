@@ -17,8 +17,9 @@ Redirect all requests to `https://github.com/captn3m0/lightsaber/`, with a statu
 - Each section is a `key=value` pair.
 - The encoding is utf8. 
 - Punycode for domain names is permitted, but not required.
-- The `url=` is permitted to be left out as the key. That way `v=lr1;https://google.com` is a valid Domain Redirect.
+- The `url=` is permitted to be left out as the key. That way `v=lr1;https://google.com` is a valid Domain Redirect. -> The value without any key associated will default to the key `url=`.
 - The ordering of the tuples (a key-value pair) is arbitary, and not mandated.
+- The default status code used, if not provided, is 301.
 
 ### Placeholders
 
